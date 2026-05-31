@@ -1,8 +1,11 @@
 # Rogue Driver Mod — ETS2
 
 **Version:** alpha 1.0
+
 **Author:** Fardin Kamal
+
 **Game:** Euro Truck Simulator 2 (1.53 – 1.58)  
+
 **Type:** AI Traffic Behavior Mod
 
 ---
