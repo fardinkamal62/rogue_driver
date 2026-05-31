@@ -1,0 +1,69 @@
+SiiNunit
+{
+traffic_data : .traffic.data {
+
+    max_vehicle_count: 200
+
+    spawn_distance_forward: 600.0
+    spawn_distance_backward: 200.0
+    spawn_distance_min: 80.0
+
+    remove_distance_forward: 800.0
+    remove_distance_backward: 250.0
+    remove_distance_min: 150.0
+
+    ai_drag_length_limits[0]: 6.0
+    ai_drag_length_limits[1]: 10.0
+
+    ai_safety_modifier: -1.0
+    ai_patience_modifier: -1.0
+
+    ai_horn_delay: (0.2, 1.0)
+    ai_blink_delay: (0.5, 1.5)
+
+    ai_safe_distance_crash: 8.0
+
+    ai_stop_distance: (1.0, 3.0)
+    ai_spacing_time: (0.1, 0.5)
+    ai_caution_time: (0.2, 0.5)
+    ai_patience_time: (1.0, 3.0)
+
+    ai_avoid_speed_coef: (0.05, 0.1)
+
+    ai_acceleration_threshold: 8.0
+    ai_deceleration_coef: (3.0, 6.0)
+    ai_change_lane_time: 1.0
+    ai_change_lane_distance: 10.0
+    ai_overtake_time: 2.0
+
+    ai_speed_coef_fog: (0.95, 1.0)
+    ai_speed_coef_curvature: (1.0, 1.0)
+    ai_speed_coef_dangerous_actor: (0.95, 1.0)
+    ai_speed_coef_preferred: (1.5, 2.0)
+
+    ai_blinker_time: (0.0, 0.1)
+    ai_blinker_offset: (0.0, 0.0)
+
+    ai_yield_max_speed: (35.0, 50.0)
+    ai_yield_wait_time: (1.0, 3.0)
+    ai_yield_timeout: (0.5, 1.5)
+
+    ai_cross_priority_wait_time: (0.2, 0.5)
+    ai_cross_acc_wait_time: (0.1, 0.3)
+    ai_cross_block_check_dist: 2.0
+
+    ai_displacement_curve_coef: 0.5
+    ai_low_probability_coef: 0.3
+
+    ai_revive_delay: (0.5, 1.0)
+    ai_revive_delay_dir_coef: 0.3
+    ai_revive_distance_base: 3.0
+    ai_revive_distance_limit: 8.0
+    ai_revive_wheel_speed_limit: 5.0
+    ai_revive_speed_limit: 8.0
+    ai_revive_reverse_len: 1.0
+    ai_revive_reverse_offset: 1.0
+    ai_revive_crash_delay: 1.0
+    ai_revive_timeout: 5.0
+}
+}

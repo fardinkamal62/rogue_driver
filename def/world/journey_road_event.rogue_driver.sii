@@ -1,0 +1,94 @@
+SiiNunit
+{
+
+journey_events_road_event : rogue_brake
+{
+    name: "Rogue driver brake check"
+    set_idx: 0
+
+    start_cutscene: j_cut.acc_stop_li
+    end_cutscene: j_cut.acc_plane
+
+    min_length: 40.0
+    max_length: 60.0
+
+    weight: 8.0
+
+    min_shoulder_space: 2.0
+    outer_lane_allowed: true
+    centerline_displacement: true
+}
+
+journey_events_road_event : rogue_tailgate
+{
+    name: "Rogue driver tailgate rage"
+    set_idx: 0
+
+    start_cutscene: j_cut.acc_stop_li
+    end_cutscene: j_cut.acc_plane
+
+    min_length: 45.0
+    max_length: 65.0
+
+    weight: 6.0
+
+    min_shoulder_space: 2.0
+    outer_lane_allowed: true
+    centerline_displacement: true
+}
+
+journey_events_road_event : rogue_blocker
+{
+    name: "Rogue driver blocking traffic"
+    set_idx: 1
+
+    start_cutscene: j_cut.acc_stop_li
+    end_cutscene: j_cut.acc_plane
+
+    min_length: 50.0
+    max_length: 70.0
+
+    weight: 5.0
+
+    min_shoulder_space: 1.0
+    outer_lane_allowed: true
+    centerline_displacement: true
+}
+
+journey_events_road_event : rogue_intersection
+{
+    name: "Rogue driver intersection incident"
+    set_idx: 0
+
+    start_cutscene: j_cut.acc_stop_li
+    end_cutscene: j_cut.acc_plane
+
+    min_length: 35.0
+    max_length: 50.0
+
+    weight: 7.0
+
+    min_shoulder_space: 2.0
+    outer_lane_allowed: false
+    centerline_displacement: false
+}
+
+journey_events_road_event : rogue_drifter
+{
+    name: "Rogue driver no lights at night"
+    set_idx: 1
+
+    start_cutscene: j_cut.acc_stop_li
+    end_cutscene: j_cut.acc_plane
+
+    min_length: 50.0
+    max_length: 75.0
+
+    weight: 4.0
+
+    min_shoulder_space: 3.0
+    outer_lane_allowed: true
+    centerline_displacement: true
+}
+
+}

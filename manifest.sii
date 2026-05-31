@@ -1,0 +1,24 @@
+SiiNunit
+{
+manifest : .manifest
+{
+    name: "Rogue Driver Mod"
+    name_localized: "Rogue Driver Mod"
+    author: "YourName"
+    description: "Makes AI traffic drive like rogue drivers — aggressive tailgating, speeding, no indicators, no lights at night, random honking and high-beam flashing. Includes custom road rage events. Based on SCS random road events system."
+
+    tags[]: "ai"
+    tags[]: "traffic"
+    tags[]: "gameplay"
+    tags[]: "difficulty"
+
+    compatible_versions[]: "1.53.*"
+    compatible_versions[]: "1.54.*"
+    compatible_versions[]: "1.55.*"
+    compatible_versions[]: "1.56.*"
+    compatible_versions[]: "1.57.*"
+    compatible_versions[]: "1.58.*"
+
+    type: "Mod"
+}
+}
