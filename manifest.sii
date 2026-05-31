@@ -4,7 +4,7 @@ manifest : .manifest
 {
     name: "Rogue Driver Mod"
     name_localized: "Rogue Driver Mod"
-    author: "YourName"
+    author: "@fardinkamal62"
     description: "Makes AI traffic drive like rogue drivers — aggressive tailgating, speeding, no indicators, no lights at night, random honking and high-beam flashing. Includes custom road rage events. Based on SCS random road events system."
 
     tags[]: "ai"
